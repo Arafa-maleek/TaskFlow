@@ -613,3 +613,4 @@ if ("serviceWorker" in navigator) {
     renderAuthVisibility();
   }
 })();
+
