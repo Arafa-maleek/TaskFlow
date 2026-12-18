@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Task Flow",
   "short_name": "Task Flow",
-  "description": "Multi-user to-do list web app with accounts, due dates, and SQLite persistence",
+  "description": "Multi-user to-do list web app with multiple user accounts, due dates, and SQLite persistence",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
